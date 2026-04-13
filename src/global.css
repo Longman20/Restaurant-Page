@@ -1,0 +1,10 @@
+body{
+    background-color: black;
+}
+#button-container{
+    display: flex;
+    justify-content: flex-end;
+    height: 3rem;
+    gap: 10px;
+    margin-bottom: 150px;
+}

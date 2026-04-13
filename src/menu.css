@@ -1,0 +1,13 @@
+
+h2{
+    font-size: 30px;
+    color: burlywood;
+    text-align: center;
+    font-style: italic;
+}
+ul{
+    list-style-type: none;
+    color: burlywood;
+    text-align: center;
+    font-size: 30px;
+}
